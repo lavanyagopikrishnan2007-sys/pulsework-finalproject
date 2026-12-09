@@ -1,4 +1,4 @@
-import dotenv from "dotenv/config";
+import dotenv from 'dotenv';
 import {createServer} from "node:http";
 import {Server} from "socket.io";
 import socketAuth from "./middleware/socketAuth.js";
