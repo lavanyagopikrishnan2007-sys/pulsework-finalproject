@@ -1,4 +1,5 @@
-node_moduls/
+node_modules/
+**/node_modules/
 .env
 .env.*
 !.env.example
@@ -7,3 +8,4 @@ coverage/
 logs/
 uploads/
 .vercel/
+*.log
