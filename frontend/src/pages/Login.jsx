@@ -1,5 +1,5 @@
 import {useState} from "react";
-import {loginStudent} from "../services/studentApi";
+import {loginStudent} from "../services/StudentApi";
 function Login(){
   const[email, setEmail]=useState("");
   const[password,setPassword]=useState("");
