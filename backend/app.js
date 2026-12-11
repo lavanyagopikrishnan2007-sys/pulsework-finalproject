@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";  // routing
 import helmet from "helmet";    // some security
 import cookieParser from "cookie-parser"
